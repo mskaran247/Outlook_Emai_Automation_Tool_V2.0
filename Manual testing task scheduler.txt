@@ -1,0 +1,7 @@
+Open PowerShell
+Go to the path
+
+PS C:\Users\Custodian\AppData\Local\Programs\Python\Python313> 
+
+Run the below command(actual path of the runner_script.py) with job id
+python "d:\Development\Outlook_Automation_Tool_V2.0\SRC\runner_script.py" --run-job 17
